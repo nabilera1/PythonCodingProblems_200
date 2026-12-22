@@ -358,7 +358,8 @@ def build(lo=None, hi=None):
               "구글 계정 하나로, 설치 없이, 브라우저에서 바로 푸는 파이썬 200문제.",
               "기초 100제 · 응용 50제 · 정보올림피아드(KOI 고등부 수준) 50제로 이루어져 있으며, "
               "모든 문제는 Google Colab에서 자동 채점됩니다.", "",
-              "저자: 김동균"]
+              "## 저자 연락처", "", "김동균(nabilera1@naver.com)", "",
+              "[teacher.wikidocs.net](https://teacher.wikidocs.net)"]
     (ROOT / "README.md").write_text("\n".join(readme) + "\n", encoding="utf-8")
     n_tests = sum(len(v) for v in tests.values())
     print(f"빌드 완료: {len(built)}개 단원, {len(built) * 5}문제, 테스트 {n_tests}개 검증")
